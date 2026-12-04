@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Unit 5 – Food and Drink · Exercises · English 7</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f8f4;--card:#fff;--ink:#15221c;--mute:#5d7068;--line:#dbe5de;--g:#1f7a5a;--gl:#e1f1e8;--r:#c73a29;--rl:#fde5e1;--on:#fff;--hero:#14513c;--c:#1f7a5a;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1814;--card:#18251f;--ink:#e6f0ea;--mute:#9bb0a5;--line:#2a3b33;--g:#5fc79b;--gl:#1d3a2e;--r:#ff8a7a;--rl:#422220;--on:#0d1a14;--hero:#0f3d2d;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Nunito,system-ui,sans-serif;padding-bottom:env(safe-area-inset-bottom,0px)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hero);z-index:30}
+h1,h2{font-family:'Baloo 2',system-ui,sans-serif;line-height:1.1;margin:0}
+button{font:inherit;cursor:pointer;color:var(--ink)}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #f2b632;outline-offset:2px}
+[hidden]{display:none!important}
+.hero{background:var(--hero);color:#fff;padding:calc(env(safe-area-inset-top,0px) + 34px) 20px 30px}
+.hero>div{max-width:980px;margin:auto}
+.emo{font-size:2rem;letter-spacing:.4rem;margin-bottom:6px}
+.hero h1{font-size:clamp(2rem,6vw,3.2rem);font-weight:800}
+.hero p{margin:8px 0 0;max-width:620px;color:#d6eadf}
+.hrow{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:20px 0 14px}
+.hrow label{display:flex;flex-direction:column;font-size:.85rem;color:#d6eadf;gap:4px}
+.hrow input{font:inherit;padding:9px 12px;border-radius:10px;border:0;min-width:220px;background:#fff;color:#15221c}
+.hero .pbar{background:rgba(255,255,255,.22)}.hero .pbar i{background:#f2b632}
+#ht{font-size:.92rem;margin:8px 0 0}
+.pri,.sec,.ghost{padding:9px 18px;border-radius:12px;font-weight:800;border:2px solid transparent}
+.pri{background:var(--g);color:var(--on)}
+.sec{background:var(--card);border-color:var(--line)}
+.ghost{background:transparent;border-color:var(--line)}
+.hero .pri{background:#f2b632;color:#2a2100}.hero .sec{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.pbar{height:10px;border-radius:99px;background:var(--line);overflow:hidden}.pbar i{display:block;height:100%;width:0;background:var(--c);border-radius:99px;transition:width .3s}
+.pbar.sm{height:7px}
+main,.wrap{max-width:980px;margin:auto;padding:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.chip{border:2px solid var(--line);background:var(--card);padding:6px 14px;border-radius:99px;font-weight:700;font-size:.92rem}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.tile{display:flex;gap:14px;align-items:center;text-align:left;background:var(--card);border:2px solid var(--line);border-left:7px solid var(--c);border-radius:16px;padding:14px;transition:transform .15s,border-color .15s}
+.tile:hover{transform:translateY(-2px);border-color:var(--c)}
+.ic{flex:none;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:1.7rem;background:color-mix(in srgb,var(--c) 16%,var(--card))}
+.tb{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.tb b{font:800 1.08rem/1.2 'Baloo 2',sans-serif}.tb small{color:var(--mute);font-size:.82rem}.tb em{font-style:normal;font-size:.85rem;font-weight:700;color:var(--c)}
+.foot{text-align:center;margin:28px 0}.lnk{background:none;border:0;color:var(--mute);text-decoration:underline;font-size:.9rem}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--card);border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:center;padding:10px 16px;flex-wrap:wrap}
+.tp{flex:1;min-width:150px;display:flex;flex-direction:column;gap:4px;font-size:.85rem;font-weight:700}
+.wrap h2{font-size:clamp(1.6rem,4vw,2.2rem);margin-bottom:4px;border-left:7px solid var(--c);padding-left:12px}
+.lead{color:var(--mute);margin:6px 0 14px}
+.pass{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:0 0 16px;max-width:75ch}.pre{white-space:pre-line}
+.banner{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;background:var(--gl);border:2px solid var(--g);border-radius:14px;padding:12px 18px;margin:0 0 16px}
+.banner b{font:800 1.8rem 'Baloo 2',sans-serif;color:var(--g)}
+.q{display:flex;gap:14px;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px;margin:0 0 12px}
+.q.right{border-color:var(--g)}.q.wrong{border-color:var(--r)}.q.self{border-color:var(--c)}
+.n{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:.9rem;background:color-mix(in srgb,var(--c) 18%,var(--card));color:var(--ink)}
+.qb{flex:1;min-width:0}.qt{margin:2px 0 10px;font-weight:700}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{border:2px solid var(--line);background:var(--bg);padding:8px 16px;border-radius:12px;font-weight:700}
+.opts button:hover:not(:disabled){border-color:var(--c)}
+.opts button.sel{border-color:var(--c);background:color-mix(in srgb,var(--c) 16%,var(--card))}
+.opts button.ok{background:var(--gl);border-color:var(--g)}.opts button.no{background:var(--rl);border-color:var(--r)}
+.opts u{text-underline-offset:3px;text-decoration-thickness:2px}
+.fld{font:inherit;padding:9px 12px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);width:min(100%,560px)}
+textarea.fld{width:100%}
+.fb{margin:8px 0 0;font-size:.92rem;color:var(--mute)}.q.self .fb{color:var(--g);font-weight:700}
+.foot2{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;margin:22px 0}
+table{border-collapse:collapse;width:100%;background:var(--card)}td,th{border:1px solid var(--line);padding:8px 10px;text-align:left}th{background:var(--gl)}
+.rep{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.big{font:800 2.4rem 'Baloo 2',sans-serif;color:var(--g)}.big span{font-size:1rem;color:var(--mute)}
+#toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 22px);transform:translate(-50%,30px);opacity:0;background:var(--ink);color:var(--bg);padding:10px 20px;border-radius:99px;font-weight:700;transition:.25s;z-index:40;pointer-events:none;max-width:92vw;text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+@media print{.top,.hero,.foot2,#toast{display:none!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="home" class="view">
+  <section class="hero"><div>
+    <div class="emo" aria-hidden="true">🍜 🥢 🥗 🍋 🍵</div>
+    <h1>Unit 5 · Food and Drink</h1>
+    <p>Exercises 1–35 for English 7. Work at your own pace, press <b>Save</b>, and come back whenever you like.</p>
+    <div class="hrow"><label>Your name<input id="hn" placeholder="Type your name"></label>
+      <button class="pri" id="co">Continue</button><button class="sec" id="rp">View report</button></div>
+    <div class="pbar"><i id="hp"></i></div><p id="ht"></p>
+  </div></section>
+  <main>
+    <div class="chips" id="fc"></div>
+    <div class="grid" id="gd"></div>
+    <p class="foot"><button class="lnk" id="clr">Clear my saved progress</button></p>
+  </main>
+</div>
+
+<div id="ex" class="view" hidden>
+  <div class="top">
+    <button class="ghost" id="bk">← All exercises</button>
+    <div class="tp"><span id="xi"></span><div class="pbar sm"><i id="xb"></i></div><span id="xc"></span></div>
+    <button class="sec" id="sv">💾 Save</button><button class="pri" id="ck">Check answers</button>
+  </div>
+  <div class="wrap">
+    <h2 id="xt"></h2><p class="lead" id="xd"></p>
+    <div class="pass pre" id="xp"></div>
+    <div id="xr"></div><div id="xq"></div>
+    <div class="foot2"><button class="ghost" id="pv">← Previous</button><button class="ghost" id="rt" hidden>Try again</button><button class="ghost" id="nx">Next exercise →</button></div>
+  </div>
+</div>
+
+<div id="rep" class="view" hidden></div>
+<div id="toast" role="status"></div>
+
+<script>
+
+const P={"eat": "Eating habits in Viet Nam Meals in Viet Nam - lunch or dinner - must include rice. Traditionally, Vietnamese meals are prepared by wives or mothers and the whole family is expected to eat. However, families now may have only one meal a day at home, and it may not include all the family members. Tastes, cooking methods and dishes are different between the three regions: the North, the Central, and the South. Nowadays, these differences have become small. When families do not have time to prepare meals, they eat out. Employees have lunch somewhere nearby the work places. Since Viet Nam opened its doors to foreign investors, more foreigners have stayed and worked in Viet Nam. As a result, more foreign restaurants have been opened in Viet Nam, especially in big cities. Young people in Viet Nam now like fast food because of its conveniences. Vietnamese food fast shops have been opened, and the most successful Vietnamese fast food chain is Pho 24. In recent years, there have been more Vietnamese fast food chains such as Bun Bo Hue 3A3.", "diet": "The Healthy Eating Diet Healthy eating is about feeling great and having more energy. If you choose the right foods, your healthy diet will be a tasty diet, too. You can still enjoy your favourite sweet and salty foods, but too much sugar and salt is bad for your body. Dairy products like milk, cheese, and yoghurt are great because they contain calcium and keep your teeth and bones healthy. You should choose low-fat dairy products. Meat, fish, eggs, beans, and nits are important, too. They keep our bodies healthy, and they give us energy to work and play. Whole grains are an important part of every meal. If you eat lots of whole grains, you will have a healthy heart. Whole grains are in bread, cereal, pasta, and rice. Dark bread and brown rice are great sources of whole grains. Fruit and vegetables are the most important part of a healthy diet. They are low in calories and full of vitamins. Eat lots of fruit and vegetables with every meal, and as snacks during the day. Fruit and vegetables with darker colours have more vitamins.", "tam": "Once being a basic food of farmers and poor families in Vietnam, com tam or broken rice is now a favourite dish of most Vietnamese. It is said that the best broken rice can be found in Saigon. When you come to Saigon, you should try this dish at least one time and you will not regret it. Com tam literally means broken rice. Broken rice originally consisted of grains which were broken during the harvesting and cleaning of rice. In the past, as most people preferred to eat the long, whole grain rice, broken rice grains were difficult to sell and usually eaten by the Vietnamese working class because of the cheap price. Nowadays, often favored over long grain rice for its unique flavour and texture, broken rice is one of the best-loved fares in Vietnam. Local broken rice eateries can practically be found on every street in Saigon. A broken rice dish is served with many beautiful colours from grilled pork chop with multi-flavour to steamed egg, shredded pork skin, pickles, vegetables such as tomatoes, cucumbers ... and especially sweet fish sauce that is the spirit of the dish.", "five": "Vietnamese cuisine is unique. It balances five tastes: spice, sour, bitter, salt and sweet. According to Vietnamese tradition, each of the tastes corresponds with an organ of the body. Cooks also try to include five types of nutrients – powder, water, minerals, protein and fat, as well as five colors – white, green, yellow, red and black – in each dish. Therefore, the dishes are balanced and colorful, attractive to both the eye and the tongue. There is also a balance between “heating” and “cooling”. Duck meat, for example, is considered cool, and is thus served in summer with ginger, which is considered warm. Chicken, on the other hand, is a warm food, so it’s usually eaten in the winter, and served with a sour sauce, which is considered cool.", "reg": "Vietnamese food culture varies by regions from the north to the south. In Northern Vietnam, food is characterized by light and balanced. Northern Vietnam is seen to be the cradle of Vietnamese cuisine with many notable dishes like Pho, Bun Rieu, Bun Thang, Bun Cha, Banh Cuon, etc. Then, food culture in Northern Vietnam became popular in Central and Southern Vietnam with suitable flavors in each regions. The regional cuisine of Central Vietnam is famous for its spicy food. Hue cuisine is typical Central Vietnam’s food culture. Food in the region is often used with chili peppers and shrimp sauces, namely, Bun Bo Hue, Banh Khoai, Banh Beo, etc. In Southern Vietnam, the warm weather and fertile soil create an ideal condition for planting a variety of fruit, vegetables and livestock. Thus, food in the region is often added with garlic, shallots and fresh herbs. Particularly, Southerners are favored of sugar; they add sugar in almost dishes. Some signature dishes from Southern Vietnam include Banh Khot and Bun Mam.", "alc": "Vietnamese people may (1)_______ to drink at coffee shops or pubs on weekdays (2)_______ their friends after work. Some of them invite their friends to drink at their homes on weekends. In the past, the Vietnamese usually (3)_______ home-made alcohol such as “ruou gao” or “ruou de”. Then, they started to drink beer or imported wines. Vietnamese people know about the damage of drinking alcohol, but they still drink. More Vietnamese people (4)_______ their free time outside their homes such as cinemas, theatres or coffee shops. The number of places for entertainment has increased in big cities. However, more young people use their free time to study or attend clubs or centres for improving (5)_______ such as communications, presentation and team working."};
+const M=(o,rows)=>rows.map(([q,a,w])=>({q,o,a,w}));
+const AS=["a","an","some","any"],HM=["How much","How many"];
+const EX={
+"Ex 5 · Box words":{t:"Complete the sentences with the words and phrases from the box.",i:M(["butter","tablespoons","winter melon juice","litres","peanut sauce","beef noodle soup"],[["____ is my favourite dish.","beef noodle soup"],["I have two ____ of sugar and 200 grams of flour.","tablespoons"],["You need eggs, sugar, flour, milk and ____ to make pancakes.","butter"],["Pour two ____ of water in the pot and boil.","litres"],["There is a glass of ____ in the fridge.","winter melon juice"],["Spring rolls are often served with vegetables and ____.","peanut sauce"]])},
+"Ex 6 · Unscramble":{t:"Reorder the letters to make words of food and drink. Type the answer.",i:[["mkli","milk"],["ftou","tofu"],["fbee","beef"],["isfh","fish"],["oonni","onion"],["lenamode","lemonade"],["ndsachwi","sandwich"],["oemlte","omelette"],["alnemir terwa","mineral water"],["isprng llro","spring roll"]].map(([s,a])=>({q:"Unscramble: <b>"+s+"</b>",a}))},
+"Ex 8 · Multiple choice":{t:"Choose the word or phrase that best fits the blank.",i:[
+{q:"I like coffee with ____ of milk.",o:["a","lot","lots","many"],a:"lots"},{q:"We often have ____ bread and eggs for breakfast.",o:["any","some","an","a"],a:"some"},{q:"There is ____ few bananas on the table.",o:["some","a","lots","an"],a:"a"},{q:"Would you like ____ apple?",o:["a","an","any","some"],a:"an"},{q:"There are ____ people waiting for the next bus.",o:["many","any","a","an"],a:"many"},{q:"He needs ____ piece of advice from his father.",o:["much","an","a","many"],a:"a"},{q:"Did she put a ____ of books on the shelf?",o:["lot","some","many","lots"],a:"lot"},{q:"He sometimes has some bread and an ____ for breakfast.",o:["ant","omelette","engineer","aircraft"],a:"omelette"},{q:"You put chicken bones and two ____ of water in the pot and boil.",o:["cans","kilos","liters","tablespoons"],a:"liters"},{q:"My favourite ____ is “bún bò”.",o:["“bánh xèo”","biscuits","chicken","dish"],a:"dish"},{q:"This restaurant ____ very delicious dishes.",o:["serves","eats","drinks","uses"],a:"serves"},{q:"Lemonade is a drink made with the juice of ____, water and sugar.",o:["oranges","lemons","apples","grapes"],a:"lemons"}]},
+"Ex 10 · Match":{t:"Match each question with its response.",i:M(["It’s beef noodle soup.","Not much.","It’s 20,000 dong.","No, I like fruit juice.","Instant noodles and omelette.","Yes, we go there twice a month."],[["What is your favourite dish?","It’s beef noodle soup."],["Does she like fried fish?","Not much."],["How much is a can of watermelon juice?","It’s 20,000 dong."],["Is milk your favourite drink?","No, I like fruit juice."],["What dishes does your father cook?","Instant noodles and omelette."],["Do you often go to that restaurant?","Yes, we go there twice a month."]])},
+"Ex 11 · Choose":{t:"Choose the correct option.",i:[
+["Would you like ____ fruits?",["some","any"],"some","an offer"],["My mother bought a ____ of food yesterday.",["lots","lot"],"lot","a lot of"],["You need 300 ____ of flour to make this cake.",["gram","grams"],"grams","300 is plural"],["Pour 2 ____ of water in the pot and boil.",["litres","kilos"],"litres","we measure liquid in litres"],["How ____ carrots are there left in the basket?",["much","many"],"many","carrots is countable"],["He gave lots ____ new clothes to poor children.",["on","of"],"of","lots of"],["I drink ____ of water every day.",["lots","much"],"lots","lots of"],["How much ____ do you have?",["money","moneys"],"money","money has no plural"],["She doesn’t have ____ information about them.",["any","a lot of"],"any","a negative sentence"],["There are a lot of ____ in the park.",["person","people"],"people","plural of person"]].map(([q,o,a,w])=>({q,o,a,w}))},
+"Ex 12 · Dialogue":{t:"Complete the dialogue with the words from the box.",p:"Waiter: Hi. How are you doing this afternoon?\nCustomer: Fine, thank you. Can I see a (1) ____, please?\nWaiter: Certainly. Today’s special is grilled tuna and (2) ____ on rye.",i:M(["enjoy","drink","are","cheese","good","else","thanks","menu"],[["Customer: Can I see a ____, please?","menu"],["Waiter: Grilled tuna and ____ on rye.","cheese"],["Customer: That sounds ____. I’ll have that.","good"],["Waiter: Would you like something to ____?","drink"],["Waiter: Here you ____.","are"],["Waiter: Can I get you anything ____?","else"],["Customer: No, ____.","thanks"],["Waiter: ____ your meal!","enjoy"]])},
+"Ex 13 · a / an / some / any":{t:"Fill in each blank with a, an, some or any.",i:M(AS,[["There isn’t ____ plum jam.","any"],["She’d like ____ apple.","an"],["There are ____ bananas.","some"],["Is there ____ pork?","any"],["There aren’t ____ beef noodles.","any"],["There are ____ sandwiches for lunch.","some"],["Is there ____ water in the fridge?","any"],["I have ____ bread for you.","some"],["He eats ____ banana after his dinner.","a"],["Would you like ____ orange juice, please?","some","an offer"]])},
+"Ex 15 · How much / many":{t:"Fill in each blank with How much or How many.",i:M(HM,[["____ beer is there in the fridge?","How much"],["____ eggs do you want?","How many"],["____ languages do you speak?","How many"],["____ people are there in the class?","How many"],["____ days are there in a week?","How many"],["____ milk do you drink every day?","How much"],["____ kilos of rice do you want?","How many"],["____ soda does she want?","How much"],["____ soup is there in the fridge?","How much"],["____ tomatoes do you want?","How many"]])},
+"Ex 2 · Odd sound out":{t:"Choose the word whose underlined sound is different. (Hint: say each word aloud.)",i:M(["A","B","C","D"],[["A. watch  B. talk  C. small  D. almost","A","watch is /ɒ/, the others are /ɔː/"],["A. doll  B. smoke  C. fox  D. bottle","B","smoke is /əʊ/, the others are /ɒ/"],["A. work  B. bored  C. pork  D. horse","A","work is /ɜː/, the others are /ɔː/"],["A. normal  B. lord  C. before  D. doctor","D","doctor ends in /ə/, the others have /ɔː/"],["A. autumn  B. author  C. daughter  D. laugh","D","laugh is /ɑː/, the others are /ɔː/"],["A. hall  B. quad  C. haunt  D. dawn","B","quad is /ɒ/, the others are /ɔː/"],["A. hot  B. pot  C. job  D. joke","D","joke is /əʊ/, the others are /ɒ/"]])},
+"Ex 23 · Reading: Banh Mi":{t:"Read the passage. Are the sentences True or False?",p:"Banh Mi, called “Vietnamese sandwich”, originates from Ho Chi Minh City. It is the most popular street food in Vietnam because of its convenience, deliciousness and nutrients. Its components are very diverse: pork, fried eggs, pate, cucumber, green onion, butter and chili sauce. It is an ideal breakfast and light snack. Today it is common in other cities too, and people can buy it very easily on the streets. The writer is a huge fan and can eat it every day.",i:M(["True","False"],[["Vietnamese sandwich originates from Ho Chi Minh City.","True"],["Vietnamese sandwich is very popular in Vietnam.","True"],["Vietnamese sandwich doesn’t have any nutrients.","False","The text says it is full of nutrients."],["Vietnamese sandwich contains only one component, pork.","False","There are many components."],["You can buy Vietnamese sandwich on most streets in Vietnam.","True"],["The writer enjoys eating Vietnamese sandwich.","True"]])},
+"Ex 25 · Reading: Recipe":{t:"Read the recipe and choose the correct answer.",p:"Hi, I’m Maya. Today I’m going to show you how to make my favorite dish. It’s salad.\nIngredients: 3 or 4 tomatoes, some lettuce, 2 boiled eggs, 1 tin of tuna.\nMethod: 1. Cut the tomatoes. 2. Put the tomato pieces and lettuce into the salad bowl. 3. Add the boiled eggs and the tin of tuna. 4. Serve the salad.",i:[
+{q:"What is Maya’s favorite dish?",o:["salad","tomatoes","tuna"],a:"salad"},{q:"What ingredients does she prepare?",o:["salad and eggs","eggs and tomatoes","salad, tomatoes, eggs and tuna"],a:"salad, tomatoes, eggs and tuna"},{q:"How many tomatoes does she prepare?",o:["2","4","3 or 4"],a:"3 or 4"},{q:"Does she prepare any eggs? Yes, she prepares ____.",o:["a kilo of tomatoes","two boiled eggs","one tin of tuna"],a:"two boiled eggs"},{q:"What does she do after cutting the tomatoes?",o:["serves the salad","adds the boiled eggs","puts the tomato pieces and lettuce into the bowl"],a:"puts the tomato pieces and lettuce into the bowl"},{q:"Does her salad have tuna? Yes, it ____.",o:["is","does","have"],a:"does"}]},
+'Ex 3 · Word stress':{t:'Choose the word with a different stress pattern.',i:M(['A','B','C','D'],[['A. sausage  B. cereal  C. chocolate  D. tomato','D','tomato is stressed on the 2nd syllable'],['A. mineral  B. lemonade  C. noodle  D. butter','B','lemonade is stressed on -ade'],['A. decide  B. combine  C. apply  D. happen','D','happen is stressed on the 1st syllable'],['A. believe  B. marriage  C. response  D. maintain','B','marriage is stressed on the 1st syllable'],['A. confident  B. important  C. together  D. exciting','A','confident is stressed on the 1st syllable']])},
+'Ex 4 · Food or drink':{t:'Is it a food or a drink?',i:M(['Food','Drink'],[['milk','Drink'],['fish','Food'],['beef','Food'],['lemonade','Drink'],['omelette','Food'],['spring roll','Food'],['pork','Food'],['coffee','Drink'],['green tea','Drink'],['mineral water','Drink'],['fried tofu','Food'],['orange juice','Drink']])},
+'Ex 7 · Box words 2':{t:'Complete the sentences with the words from the box.',i:M(['cook','use','drink','favourite','traditional','bowl'],[['Is winter melon juice your ____ drink?','favourite'],['You should ____ the best kind of rice to make noodles.','use'],['She ordered a ____ of eel soup and a cup of green tea.','bowl'],['Can you ____ kebab rice noodles?','cook'],['What foreign food or ____ do you like?','drink'],['“Phở” is a special kind of ____ Vietnamese dish.','traditional']])},
+'Ex 9 · Word forms':{t:'Write the correct form of the word in brackets. Type the answer.',i:[['There aren’t any vegetables and fruits ____. (leave)','left'],['It was so ____ when I tried sticky rice for the first time. (taste)','tasty'],['My Grandma is cooking sweet soup ____. (fragrant)','fragrantly'],['Viet Nam cuisine has a ____ of unique foods. (variable)','variety'],['Its broth is made by ____ chicken bones. (stew)','stewing'],['The soup had a very ____ taste. (salt)','salty'],['She covered the cake with a ____ of sugar and egg whites. (mix)','mixture'],['Most children enjoy eating ____ chicken and French fries. (fry)','fried'],['The pineapple was sweet and ____. (juice)','juicy'],['Meats and fish are ____ used in all Vietnamese cooking. (common)','commonly']].map(([q,a])=>({q,a}))},
+'Ex 14 · a / an / some / any 2':{t:'Fill in each blank with a, an, some or any.',i:M(AS,[['There is ____ goldfish in the tank.','a'],['There is ____ money in the pocket.','some'],['There isn’t ____ milk left in the fridge.','any'],['There are ____ plums in the basket.','some'],['There aren’t ____ pears on the tree.','any'],['There aren’t ____ people in the room.','any'],['There is ____ meat in the sandwich.','some'],['There aren’t ____ buses at this time of the day.','any'],['There are ____ pictures on the wall.','some'],['There is ____ egg in the frying pan.','an'],['There is ____ snake in the forest.','a'],['There are ____ cards in the box.','some'],['There is not ____ cheese in my house.','any'],['There is ____ potato in the garden.','a']])},
+'Ex 18 · Responses':{t:'Choose the correct response.',i:[['What’s the name of the dish?',['It’s from noodles.','It’s banh xeo.'],1],['What would you like to eat?',['Yes, sure.','I’d like a bowl of pho.'],1],['Would you like anything to drink?',['Can I have some orange juice?','I’d like some grapes.'],0],['Can I get you anything for dessert?',['Can I have some water?','Yes. Can I have an ice cream?'],1],['Would you like anything else?',['Yes, of course. Here you are.','I’d like a salad, please.'],1],['How often do you have fizzy drinks?',['I sometimes drink them.','I think they’re not good.'],0],['How often do you eat fruits?',['Fruits are good.','Twice a week, I think.'],1],['Can I help you?',['Here you are.','Can I have the menu, please?'],1],['How about a drink?',['I’d like some chicken soup.','No, thank you.'],1],['What can I do for you?',['I’d like a cheeseburger.','Anything to drink?'],0],['Can I have the menu, please?',['Thank you.','Here you are.'],1],['I love drinking orange juice.',['How often?','How many?'],0]].map(([q,o,a])=>({q,o,a:o[a]}))},
+'Ex 22 · Reading: family meals':{t:'Read the passage. Are the sentences True or False?',p:'In Vietnam, family meals with many traditional foods are one of the unique cultural features. They are more appreciated now that people are getting busier. In big cities such as Hanoi and Ho Chi Minh City, parents take their children to school before going to work. The children have lunch at school and the parents usually eat lunch at the office. Therefore, dinner becomes the most important meal of the day for most families in Vietnam, because it connects family members and helps them share a meal and talk after a hard day.',i:M(['True','False'],[['Dinner is the most important meal of all families in Vietnam.','False','The text says “most of the families”.'],['Meals with traditional food play an important role in Vietnamese culture.','True'],['Children in big cities usually have lunch at school.','True'],['When people become busier, family meals are less appreciated.','False','They are more appreciated.'],['Having dinner together helps family members become closer.','True']])},
+'Ex 27 · Pho gaps':{t:'Fill in each blank with a word from the box: basic, stewing, pot, vary, most, even, broth, rice.',i:M(['basic','stewing','pot','vary','most','even','broth','rice'],[['Pho is one of the ____ popular Vietnamese dishes.','most'],['Pho is a noodle soup of ____, rice noodles, herbs and meat.','broth'],['There are two ____ types of pho: Pho Bo and Pho Ga.','basic'],['Pho Bo broth is made by stewing cow bones in a large ____.','pot'],['Chicken broth is made by ____ chicken bones.','stewing'],['The noodle itself is made from varieties of ____.','rice'],['The ingredients and toppings may ____ a slight bit in the North and the South.','vary'],['Pho is normally eaten for breakfast, but many people eat it at lunch, or ____ dinner.','even']])},
+'Ex 28 · Bun cha gaps':{t:'Choose the word which best fits each gap.',i:[['Pho might be Vietnam’s ____ famous dish.',['most','the most','best','the best'],'most'],['You will be ____ by a plate of vermicelli, a bowl of broth with grilled pork and herbs.',['cooked','made','served','tried'],'served'],['… and a ____ of fresh herbs.',['bottle','pot','bar','basket'],'basket'],['The broth and the pork make this dish ____.',['simple','comfort','specially','unique'],'unique'],['Bun cha sets often come with fried crab spring ____.',['pieces','rolls','halves','slices'],'rolls'],['It’s what Obama ate during his night ____ with Bourdain.',['out','in','towards','along'],'out']].map(([q,o,a])=>({q,o,a}))}
+};
+
+/* ---------- new exercises ---------- */
+const m=(q,o,a,alt)=>({q,o,a,alt});
+const TY=rows=>rows.map(([q,a,alt])=>({q,a,alt}));
+const SC=(rows,e)=>rows.map(([q,a])=>({q,a,e:e||2}));
+const UL=(s,a)=>({q:'Which underlined part is pronounced differently?',o:s.split('|').map(w=>w.replace(/\[(.*?)\]/g,'<u>$1</u>')),a});
+delete EX['Ex 2 · Odd sound out'];
+EX['Ex 1 · Sort the sounds']={t:'Put the words into the correct column: /ɒ/ or /ɔː/.',i:M(['/ɒ/','/ɔː/'],
+ 'bottle:o pot:o shot:o fault:c launch:c body:o small:c corpse:c shock:o law:c call:c tall:c lot:o oar:c daughter:c dawn:c bawl:c cot:o robbery:o roar:c pond:o bother:o crawl:c lock:o box:o stop:o horn:c dog:o odd:o born:c soar:c fall:c lord:c hop:o board:c'
+ .split(' ').map(x=>{const [w,c]=x.split(':');return ['<b>'+w+'</b>',c==='o'?'/ɒ/':'/ɔː/']}))};
+EX['Ex 2 · Odd sound out']={t:'Choose the word that has the underlined part pronounced differently from the others.',i:[
+ UL('w[a]tch|t[a]lk|sm[a]ll|[a]lmost','watch'),UL('d[o]ll|sm[o]ke|f[o]x|b[o]ttle','smoke'),UL('w[or]k|b[or]ed|p[or]k|h[or]se','work'),
+ UL('n[or]mal|l[or]d|bef[or]e|doct[or]','doctor'),UL('[au]tumn|[au]thor|d[au]ghter|l[au]gh','laugh'),UL('h[a]ll|qu[a]d|h[au]nt|d[aw]n','quad'),
+ UL('h[o]t|p[o]t|j[o]b|j[o]ke','joke'),UL('cr[o]p|[o]ften|st[o]ry|n[au]ghty','crop'),UL('[aw]ful|st[a]nd|st[a]ll|n[au]ghty','stand'),
+ UL('l[au]nch|t[or]ch|l[or]d|w[or]d','word'),UL('p[or]t|sh[or]t|cl[o]ck|[o]rphan','clock'),UL('g[o]tten|oni[o]n|t[o]p|bl[o]ck','onion'),
+ UL('f[a]n|c[a]t|w[a]nt|b[a]ck','want'),UL('w[a]sh|sw[a]n|f[a]ll|qu[a]lity','fall'),UL('[a]lways|s[a]lt|wh[a]t|b[a]ll','what')]};
+EX['Ex 8 · Multiple choice'].i.push(
+ m('Does she have ____ brothers or sisters?',['lots','a lot','some','any'],'any'),
+ m('Don’t worry. We have ____ time to finish the project.',['a','any','many','much'],'much'),
+ m('I want to make lemonade but there isn’t ____ sugar in the jar.',['lots of','much','any','some'],'any',['much']),
+ m('The ____ for beef noodle soup is made by stewing beef bones in a large pot.',['butter','broth','sauce','sausage'],'broth'),
+ m('You need eggs, flour, sugar, milk, and butter ____ pancakes.',['to make','making','make','makes'],'to make'),
+ m('There isn’t any rice left, but we can have ____ instead.',['pepper','sugar','flour','noodles'],'noodles'),
+ m('She wants to buy a ____ of tomatoes and two cabbages.',['kilo','bottle','glass','litre'],'kilo'),
+ m('Is there any meat ____ in the fridge?',['leave','to leave','left','leaving'],'left'));
+EX['Ex 19 · Order the conversation']={t:'Reorder the sentences (A–K) to make a logical conversation. Line 1 is A. Type the letter of each next line.',
+ p:'A. Good morning. What can I get you today?\nB. A bowl of mixed type, please. And I’d like non-fat broth.\nC. Hm, I think I’ll go for non-fat. And what do you have for drink?\nD. Alright, two green teas, please, with less ice.\nE. Got it. I’ll be right back with your order.\nF. Sure. Which type of beef would you like? We have medium-rare, well-done and mixed.\nG. OK. And for chicken pho would you like white meat or dark meat?\nH. Sure. Would you like non-fat or fatty broth for your chicken pho?\nI. Can I have a mix of them? Oh, and I’d like boneless chicken slices, please.\nJ. Well, we have green iced tea for free. You can also order juice, mineral water or beer.\nK. I’d like Vietnamese pho, please. Beef pho for me and chicken pho for my sister.',
+ i:TY('K F B G I H C J D E'.split(' ').map((a,n)=>['Line '+(n+2)+' is letter…',a]))};
+EX['Ex 20 · Complete the conversation']={t:'Choose the sentence (a–e) that fits each blank.',
+ p:'a. Wow, it is healthy because it has vegetables and fresh ingredients.\nb. Wow, these dishes look so delicious. What is this, Minh?\nc. Fresh spring rolls? I think spring rolls must be fried.\nd. This pancake is much bigger than the one I often cook at home. Is it crispy?\ne. And what’s inside the pancake?',
+ i:M(['a','b','c','d','e'],[['(1) Lilly: ____ / Minh: This is called fresh spring rolls.','b'],['(2) Lilly: ____ / Minh: There are many types of them. The fresh spring roll has shrimp, vegetables, herbs and rice noodles.','c'],['(3) Lilly: ____ / Minh: Yes, it is. And this is a sizzling pancake.','a'],['(4) Lilly: ____ / Minh: Yes, it is. It is made from rice flour, coconut milk and turmeric powder.','d'],['(5) Lilly: ____ / Minh: The filling includes shrimp, pork belly and bean sprouts.','e']])};
+EX['Ex 20a · Reading: eating habits']={t:'Read the passage, then answer the questions in a short sentence.',p:P.eat,i:[
+ ['What do meals in Viet Nam usually include?','They include rice.',['rice']],['When have more foreign restaurants been opened in Viet Nam?','Since Viet Nam opened its doors to foreign investors.',['foreign','investors']],
+ ['Why do young people in Viet Nam like fast food?','Because of its conveniences.',['convenien']],['Where do most employees have lunch?','Somewhere nearby the work places.',['near']],
+ ['What is the most successful Vietnamese fast food chain?','Pho 24.',['pho','24']]].map(([q,a,kw])=>({q,a,kw}))};
+EX['Ex 21 · Reading: healthy eating']={t:'Read the passage, then answer the questions in a short sentence.',p:P.diet,i:[
+ ['What does the healthy eating diet help you?','It helps you feel great and have more energy.',['energy']],['What can you also enjoy when you have a healthy diet?','Your favourite sweet and salty foods.',['sweet','salty']],
+ ['Why are dairy products good for your health?','They contain calcium and keep your teeth and bones healthy.',['calcium']],['What is the function of meat, fish, eggs, beans and nuts?','They keep our bodies healthy and give us energy.',['energy']],
+ ['Why are whole grains an important part of every meal?','They give you a healthy heart.',['heart']],['What types of foods can we get whole grains from?','Bread, cereal, pasta and rice.',['bread']],
+ ['Why are fruit and vegetables the most important part of a healthy diet?','They are low in calories and full of vitamins.',['vitamin']],['What types of fruit and vegetables have more vitamins?','Those with darker colours.',['dark']]].map(([q,a,kw])=>({q,a,kw}))};
+EX['Ex 23a · Reading: com tam']={t:'Read the text. Are the statements True or False?',p:P.tam,i:M(['True','False'],[
+ ['Today, com tam is only eaten by poor Vietnamese.','False'],['Com tam is made from broken rice grains.','True'],['In the past, most people didn’t eat broken rice grains because they were cheap.','False','They preferred whole grain rice; broken rice was hard to sell.'],
+ ['It is difficult to find a place to eat com tam in Saigon.','False'],['The most important part of com tam is sweet fish sauce.','True'],['Com tam is now a favourite dish of Vietnamese people, especially Saigonese.','True']])};
+EX['Ex 24 · Reading: five tastes']={t:'Read the text and choose the correct answer.',p:P.five,i:[
+ m('Which number is important in Vietnamese cuisine?',['Three','Four','Five','Six'],'Five'),m('Duck meat is often eaten with ginger because it is ____.',['delicious','warm','cool','hot'],'cool'),
+ m('In winter, Vietnamese people usually eat chicken with sour sauce because chicken is considered ____.',['cool','warm','nutritious','good'],'warm'),m('Which colour is NOT usually included in Vietnamese food?',['Black','Red','Blue','Yellow'],'Blue'),
+ m('Why do cooks include different tastes, colours and nutrients?',['To make it pleasing to the eye','To make it good for health','To make it attractive to the tongue','All of the above'],'All of the above')]};
+EX['Ex 26 · Reading: regional food']={t:'Read the text and choose the correct answer.',p:P.reg,i:[
+ m('It is considered that Vietnamese cuisine ____.',['originated from the North','became more and more popular','always combines taste and colour','can be found only in Northern Vietnam'],'originated from the North'),
+ m('What are the features of Northern Vietnamese food?',['It’s delicious and healthy.','It’s sweet and sour.','It’s light and balanced.','It’s a bit fatty and salty.'],'It’s light and balanced.'),
+ m('Hue cuisine is notable for its ____.',['colorful food','spicy taste','bitter taste','light flavor'],'spicy taste'),
+ m('In Southern Vietnam, ____.',['the warm weather makes it hard to plant fruit and vegetables','fresh herbs are always used in cooking','people love sweet food','sugar is often added to dishes'],'sugar is often added to dishes',['people love sweet food']),
+ m('Which of the following is NOT true?',['Food in Vietnam changes region to region.','Southerners do not like northern food due to its light flavor.','Chili peppers and shrimp sauces are among the frequently used ingredients.','Bun Bo Hue is a typical dish of the Central Vietnam cuisine.'],'Southerners do not like northern food due to its light flavor.')]};
+EX['Ex 27a · Cloze: leisure time']={t:'Choose the correct answer A, B, C or D to fill each blank.',p:P.alc,i:[
+ m('Blank (1)',['go','go out','go on','go away'],'go out'),m('Blank (2)',['for','of','with','to'],'with'),m('Blank (3)',['drink','drinking','to drink','drank'],'drank'),
+ m('Blank (4)',['spend','take','come','waste'],'spend'),m('Blank (5)',['knowledge','skills','experience','memory'],'skills')]};
+EX['Ex 28a · Reorder the words']={t:'Reorder the words and phrases to make sentences. Type the full sentence.',i:TY([
+ ['are / There / vegetables / and fruit / some / in / kitchen / the /.','There are some vegetables and fruit in the kitchen.'],
+ ['How / is / much / bowl / of / a / beef noodles soup /?','How much is a bowl of beef noodles soup?',['How much is a bowl of beef noodle soup?']],
+ ['hometown / your / “bánh xèo” / popular / Is / in /?','Is “bánh xèo” popular in your hometown?'],
+ ['a great source / Cooking blogs / of / information / are / recipes / about /.','Cooking blogs are a great source of information about recipes.'],
+ ['making / people / enjoy / Some / at / their own meals / home /.','Some people enjoy making their own meals at home.'],
+ ['with / is / Vietnam / famous / and delicious / its / traditional dishes /.','Vietnam is famous with its traditional and delicious dishes.',['Vietnam is famous with its delicious and traditional dishes.']]])};
+EX['Ex 29 · Make questions']={t:'Make questions with How much or How many and the hints.',i:TY([
+ ['meat / we / need','How much meat do we need?'],['spring rolls / she / want to eat','How many spring rolls does she want to eat?'],['apple juice / Mai / drink / every day','How much apple juice does Mai drink every day?'],
+ ['stars / there / in the sky','How many stars are there in the sky?'],['kilos of oranges / your mother / bought','How many kilos of oranges did your mother buy?',['How many kilos of oranges has your mother bought?']],
+ ['money / we / need / buy / that house','How much money do we need to buy that house?'],['apples / we / have','How many apples do we have?'],['sugar / you / need','How much sugar do you need?'],
+ ['milk / Nga / need','How much milk does Nga need?'],['people / there / your family','How many people are there in your family?'],['orange juice / she / drink every day','How much orange juice does she drink every day?'],
+ ['films / you / watch / last month','How many films did you watch last month?']])};
+EX['Ex 30 · Write the answers']={t:'Write complete answers using the hints in brackets.',i:TY([
+ ['How many books are there on the shelf? (lots of)','There are lots of books on the shelf.',['There are lots of books.']],
+ ['How many days did you spend in Nha Trang? (three)','I spent three days in Nha Trang.',['I spent 3 days in Nha Trang.']],
+ ['How much beef do you have? (a kilo)','I have a kilo of beef.'],
+ ['How many tomatoes are there in the fridge? (five)','There are five tomatoes in the fridge.',['There are 5 tomatoes in the fridge.']],
+ ['How much information does she have about him? (some)','She has some information about him.'],
+ ['How much time do we have to finish the project? (a lot of)','We have a lot of time to finish the project.']])};
+EX['Ex 31 · Write sentences']={t:'Write complete sentences using the given words. (Self-check: compare with the model answer.)',i:SC([
+ ['Snack / be / small / meal / you / eat / when / hungry','A snack is a small meal that you eat when you are hungry.'],['How much / water / should / I / pour / pot?','How much water should I pour into the pot?'],
+ ['I / be / afraid / there / not / sugar / left / refrigerator','I am afraid there is not any sugar left in the refrigerator.'],
+ ['main / ingredient / use / Vietnamese food / be / rice / fish sauce / vegetables','The main ingredients used in Vietnamese food are rice, fish sauce and vegetables.'],
+ ['Many / main / dish / and / snacks / Vietnam / be / made / from / rice','Many main dishes and snacks in Vietnam are made from rice.'],
+ ['Banh Chung / be / Vietnamese / traditional / dish / that / must / part / Tet meals','Banh Chung is a traditional Vietnamese dish that must be part of Tet meals.'],
+ ['Can / you / tell / me / how / cook / beef / noodle?','Can you tell me how to cook beef noodles?'],['What / your / favourite / dish / breakfast?','What is your favourite dish for breakfast?'],
+ ['Do / you / want / try / chicken soup / I / cook?','Do you want to try the chicken soup I cook?'],
+ ['There / not / something / left / dinner / so / I / have to / eat / restaurant','There is not anything left for dinner, so I have to eat in a restaurant.']])};
+EX['Ex 32 · Rewrite the sentences']={t:'Rewrite the sentences without changing the meaning. (Self-check.)',i:SC([
+ ['There is beef and chicken in the menu. → The menu …','The menu has beef and chicken.'],['I like salad best. → Salad is …','Salad is my favourite food.'],
+ ['The market does not have any carrots. → There …','There are not any carrots in the market.'],['How much is a bowl of noodles? → How much does …','How much does a bowl of noodles cost?'],
+ ['How many kilos of rice would you like? → How many kilos of rice do …','How many kilos of rice do you want?'],['There are some bananas on the table. → It has …','It has some bananas on it.'],
+ ['There is some milk in the bottle. → Some …','Some milk is in the bottle.'],['Beef noodle soup is my favorite food. → My favorite …','My favorite food is beef noodle soup.'],
+ ['I like drinking coffee. → Coffee …','Coffee is my favourite drink.'],['I eat chicken noodle soup in the morning. → I have …','I have chicken noodle soup for breakfast.']],1)};
+EX['Ex 33 · British eating habits']={t:'Write complete sentences using the guided words. (Self-check.)',i:SC([
+ ['Today, British people / eat out / more often / they / the past','Today, British people eat out more often than they did in the past.'],['There / lot / traditional pubs / serving tasty meals / very good prices','There are a lot of traditional pubs serving tasty meals at very good prices.'],
+ ['Some people / no time / prepare / meals / their own','Some people have no time to prepare meals on their own.'],['They / go / fast food restaurants / have some snacks / such / hamburgers / sandwiches','They go to fast food restaurants to have some snacks such as hamburgers and sandwiches.'],
+ ['Many British people / like / try / some traditional dishes / different parts / the world','Many British people like to try some traditional dishes from different parts of the world.'],['That’s why / international restaurants / popular / Britain','That’s why international restaurants are popular in Britain.']])};
+EX['Ex 34 · Paragraph: meals in Viet Nam']={t:'Reorder the words and phrases to make sentences of a paragraph. (Self-check.)',i:SC([
+ ['three meals a day, / Vietnamese people / Most / breakfast, lunch and dinner / have /','Most Vietnamese people have three meals a day: breakfast, lunch and dinner.'],
+ ['bread, noodles / They / such as / savoury foods / and sticky rice for breakfast / often have /','They often have savoury foods such as bread, noodles and sticky rice for breakfast.'],
+ ['and the lunch is / is often / Lunchtime / a quick / but / between 12 and 1p.m. / nutritious meal /','Lunchtime is often between 12 and 1 p.m. and the lunch is a quick but nutritious meal.'],
+ ['Dinner / of all family members / the main meal in Viet Nam / is / with / the attendance /','Dinner is the main meal in Viet Nam with the attendance of all family members.'],
+ ['on the table / In a meal / people / take food / from / shared plates /','In a meal people take food from shared plates on the table.'],
+ ['watching the news / in their mealtime / Many / like families / on TV /','Many families like watching the news on TV in their mealtime.']])};
+EX['Ex 35 · Essay: eating habits']={t:'Write a short essay about eating habits in Viet Nam. (Self-check.)',i:[{q:'<b>General features:</b> varied and delicious, low-fat and high in carbohydrates.<br><b>Traditional cooking:</b> fresh ingredients, little oil, various herbs and vegetables.<br><b>Dishes of a meal:</b> meat, fish, eggs, tofu, vegetables, soup and rice (rice is the staple).<br><b>Arrangement:</b> members sit around a tray of dishes with a small bowl of fish sauce in the middle; they use chopsticks and spoons to get their share.<br><b>Summary:</b> healthy and popular in other countries.<br>Start with “Vietnamese food …”',e:10,
+ a:'Vietnamese food is varied and delicious. It is considered low in fat and high in carbohydrates. Traditional Vietnamese cooking uses fresh ingredients, little oil, and various herbs and vegetables. A meal usually includes meat, fish, eggs, tofu, vegetables, soup and rice, and rice is the staple. In many families, members sit around a tray of several dishes with a small bowl of fish sauce in the middle. They use chopsticks and spoons to get their share from the common dishes. In short, Vietnamese food is healthy and popular in other countries.'}]};
+
+
+/* ---------- engine ---------- */
+const $=s=>document.querySelector(s);
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const norm=s=>String(s).toLowerCase().replace(/[’‘]/g,"'").replace(/[“”.,!?;:()"]/g,'').replace(/\s+/g,' ').trim();
+const alts=it=>[].concat(it.a,it.alt||[]);
+const good=(it,v)=>{if(it.e)return null;if(v==null)return false;
+  if(it.o)return alts(it).includes(v);
+  if(it.kw)return it.kw.every(w=>norm(v).includes(w));
+  return alts(it).map(norm).includes(norm(v))};
+function key(k){const m=k.match(/Ex (\d+)([a-z]?)/);return m[1]*10+(m[2]?m[2].charCodeAt(0)-96:0)}
+Object.keys(EX).sort((a,b)=>key(a)-key(b)).forEach(k=>{const v=EX[k];delete EX[k];EX[k]=v});
+const K=Object.keys(EX);
+const CAT={snd:['Sounds','🔊','#7c5cd6'],voc:['Vocabulary','🍜','#e8871e'],gra:['Grammar','🧩','#1f7a5a'],com:['Speaking','💬','#2a7fd1'],rea:['Reading','📖','#0f9aa0'],wri:['Writing','✍️','#d6457b']};
+const CM={1:'snd',2:'snd',3:'snd',4:'voc',5:'voc',6:'voc',7:'voc',9:'voc',8:'gra',11:'gra',13:'gra',14:'gra',15:'gra',10:'com',12:'com',18:'com',19:'com',20:'com','28a':'wri',29:'wri',30:'wri',31:'wri',32:'wri',33:'wri',34:'wri',35:'wri'};
+const cat=k=>CM[k.split(' · ')[0].slice(3)]||'rea';
+const KEY='unit5-exercises-v1';
+let S={name:'',a:{},d:{},last:null};
+try{S=Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+let tt,st,cur=null,els=[],vals=[],F='all',blank=false;
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2600)}
+function save(show){try{localStorage.setItem(KEY,JSON.stringify(S));if(show)toast('Saved ✓ '+new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})+'. You can close this page and continue later on this device.')}catch(e){if(show)toast('Saving is not available in this browser.')}}
+const later=()=>{clearTimeout(st);st=setTimeout(()=>save(),500)};
+const ans=k=>(S.a[k]||[]).filter(v=>v!=null&&v!=='').length;
+function show(v){['home','ex','rep'].forEach(x=>$('#'+x).hidden=x!==v);window.scrollTo(0,0)}
+
+function home(){
+  show('home');
+  const tq=K.reduce((s,k)=>s+EX[k].i.length,0),aq=K.reduce((s,k)=>s+ans(k),0),dn=K.filter(k=>S.d[k]).length;
+  $('#hn').value=S.name||'';$('#hp').style.width=Math.round(aq/tq*100)+'%';
+  $('#ht').textContent=aq+' of '+tq+' questions answered · '+dn+' of '+K.length+' exercises checked';
+  $('#co').textContent=S.last&&EX[S.last]?'Continue: '+S.last.split(' · ')[0]:'Start Exercise 1';
+  const fc=$('#fc');fc.innerHTML='';
+  [['all','All']].concat(Object.entries(CAT).map(([c,v])=>[c,v[1]+' '+v[0]])).forEach(([c,l])=>{
+    const b=document.createElement('button');b.className='chip'+(F===c?' on':'');b.textContent=l;b.onclick=()=>{F=c;home()};fc.append(b)});
+  const gd=$('#gd');gd.innerHTML='';
+  K.filter(k=>F==='all'||cat(k)===F).forEach(k=>{
+    const [cn,ic,col]=CAT[cat(k)],n=EX[k].i.length,a=ans(k),d=S.d[k];
+    const b=document.createElement('button');b.className='tile';b.style.setProperty('--c',col);
+    b.innerHTML='<span class="ic">'+ic+'</span><span class="tb"><b></b><small></small><span class="pbar sm"><i></i></span><em></em></span>';
+    b.querySelector('b').textContent=k.split(' · ')[1];
+    b.querySelector('small').textContent=k.split(' · ')[0]+' · '+cn+' · '+n+' questions';
+    b.querySelector('i').style.width=Math.round(a/n*100)+'%';
+    b.querySelector('em').textContent=d?(d.t?'Checked: '+d.g+' / '+d.t:'Checked (self-check)'):a?'In progress: '+a+' / '+n:'Not started';
+    b.onclick=()=>openEx(k);gd.append(b)});
+}
+function prog(){const n=EX[cur].i.length,a=ans(cur);$('#xb').style.width=Math.round(a/n*100)+'%';$('#xc').textContent=a+' of '+n+' answered'}
+function openEx(k){
+  cur=k;S.last=k;save();show('ex');blank=false;
+  const e=EX[k],[cn,ic,col]=CAT[cat(k)];
+  $('#ex').style.setProperty('--c',col);
+  $('#xi').textContent=ic+' '+k.split(' · ')[0]+' · '+cn;$('#xt').textContent=k.split(' · ')[1];$('#xd').textContent=e.t;
+  const p=$('#xp');p.textContent=e.p||'';p.hidden=!e.p;
+  const box=$('#xq');box.innerHTML='';$('#xr').innerHTML='';els=[];vals=(S.a[k]||[]).slice();
+  e.i.forEach((it,i)=>{
+    const d=document.createElement('div');d.className='q';
+    d.innerHTML='<span class="n">'+(i+1)+'</span><div class="qb"><p class="qt">'+it.q+'</p><div class="opts"></div><p class="fb"></p></div>';
+    const o=d.querySelector('.opts');
+    if(it.o)it.o.forEach(t=>{const b=document.createElement('button');b.innerHTML=t;
+      if(vals[i]!=null&&b.textContent===vals[i])b.classList.add('sel');
+      b.onclick=()=>{vals[i]=b.textContent;[...o.children].forEach(x=>x.classList.toggle('sel',x===b));S.a[k]=vals;prog();later()};o.append(b)});
+    else{const n=document.createElement(it.e?'textarea':'input');n.className='fld';if(it.e)n.rows=it.e;n.value=vals[i]||'';
+      n.setAttribute('aria-label','Answer');n.placeholder=it.e?'Write your answer here…':'Type your answer';
+      n.oninput=()=>{vals[i]=n.value.trim()||null;S.a[k]=vals;prog();later()};o.append(n)}
+    box.append(d);els.push({d,it})});
+  $('#ck').hidden=false;$('#ck').textContent='Check answers';$('#rt').hidden=true;
+  const x=K.indexOf(k);$('#pv').hidden=x===0;$('#nx').hidden=x===K.length-1;
+  prog();if(S.d[k])grade();window.scrollTo(0,0);
+}
+function grade(){
+  let g=0,t=0,s=0;
+  els.forEach(({d,it},i)=>{const v=vals[i]??null,r=good(it,v);
+    d.querySelectorAll('button,input,textarea').forEach(n=>{n.disabled=true;
+      if(n.tagName==='BUTTON'){if(alts(it).includes(n.textContent))n.classList.add('ok');else if(n.classList.contains('sel'))n.classList.add('no')}});
+    const fb=d.querySelector('.fb');
+    if(r===null){s++;d.classList.add('self');fb.textContent='Model answer: '+it.a}
+    else{t++;if(r)g++;d.classList.add(r?'right':'wrong');fb.textContent=(r?'✓ ':(v===null?'– No answer. ':'✗ ')+'Answer: '+it.a+'. ')+(it.w||'')}});
+  S.d[cur]={g,t,s};save();
+  $('#xr').innerHTML='<div class="banner"><b>'+(t?g+' / '+t:'Self-check')+'</b><span>'+(t?(g===t?'Perfect!':g/t>=.7?'Well done!':'Keep practising'):'Compare your writing with the model answer')+(s&&t?' · '+s+' self-check':'')+'</span></div>';
+  $('#ck').hidden=true;$('#rt').hidden=false;
+}
+function report(){
+  show('rep');let g=0,t=0,s=0;
+  const rows=K.map(k=>{const d=S.d[k],n=EX[k].i.length;if(d){g+=d.g;t+=d.t;s+=d.s}
+    return '<tr><td>'+k+'</td><td>'+(d?(d.t?d.g+' / '+d.t:'Self-check'):'Not checked yet')+'</td><td style="width:34%">'+(d&&d.t?'<div class="pbar sm" style="--c:'+CAT[cat(k)][2]+'"><i style="width:'+Math.round(d.g/d.t*100)+'%"></i></div>':'')+'</td></tr>'}).join('');
+  const pct=t?Math.round(g/t*100):0,lv=pct>=90?'Excellent':pct>=75?'Good':pct>=50?'Fair':'Needs more practice';
+  const weak=K.filter(k=>S.d[k]&&S.d[k].t&&S.d[k].g/S.d[k].t<.6),todo=K.filter(k=>!S.d[k]).length;
+  const txt=(S.name||'Student')+' – '+g+'/'+t+' ('+pct+'%) '+lv+'\n'+K.map(k=>k+': '+(S.d[k]?(S.d[k].t?S.d[k].g+'/'+S.d[k].t:'self-check'):'not checked')).join('\n');
+  $('#rep').innerHTML='<div class="wrap"><div class="rep"><h2 style="border:0;padding:0">Report</h2><p><b>'+esc(S.name||'Student')+'</b> · '+new Date().toLocaleDateString()+'</p>'
+   +'<div class="big">'+g+' / '+t+' <span>'+(t?'('+pct+'%) '+lv:'No exercise checked yet')+'</span></div>'
+   +'<p>'+K.filter(k=>S.d[k]).length+' of '+K.length+' exercises checked'+(todo?' · '+todo+' still to do':'')+(s?' · '+s+' self-check items (not scored)':'')+'</p>'
+   +'<table>'+rows+'</table><p>'+(weak.length?'<b>Review first:</b> '+weak.join(', '):t?'No weak areas. Great work!':'')+'</p>'
+   +'<div class="foot2"><button class="ghost" id="rb">← All exercises</button><button class="sec" id="rc">Copy report</button><button class="sec" id="rpp">Print</button></div></div></div>';
+  $('#rb').onclick=home;$('#rpp').onclick=()=>window.print();
+  $('#rc').onclick=()=>{try{navigator.clipboard.writeText(txt).then(()=>toast('Report copied ✓'),()=>toast('Copy is not available here.'))}catch(e){toast('Copy is not available here.')}};
+}
+$('#hn').oninput=e=>{S.name=e.target.value.trim();later()};
+$('#co').onclick=()=>openEx(S.last&&EX[S.last]?S.last:K[0]);
+$('#rp').onclick=report;
+$('#bk').onclick=()=>{save();home()};
+$('#sv').onclick=()=>save(true);
+$('#ck').onclick=()=>{const n=EX[cur].i.length-ans(cur);
+  if(n>0&&!blank&&!EX[cur].i.some(i=>i.e)){blank=true;$('#ck').textContent=n+' blank. Tap again to check';return}grade()};
+$('#rt').onclick=()=>{delete S.d[cur];S.a[cur]=[];save();openEx(cur)};
+$('#pv').onclick=()=>openEx(K[K.indexOf(cur)-1]);
+$('#nx').onclick=()=>openEx(K[K.indexOf(cur)+1]);
+let cc=false;$('#clr').onclick=e=>{if(!cc){cc=true;e.target.textContent='Tap again to delete all saved answers';return}
+  S={name:'',a:{},d:{},last:null};try{localStorage.removeItem(KEY)}catch(x){}cc=false;e.target.textContent='Clear my saved progress';home();toast('Progress cleared')};
+home();
+</script>
+</body>
+</html>
